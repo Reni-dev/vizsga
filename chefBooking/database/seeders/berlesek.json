@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "uid": 1,
+        "chefId": 1,
+        "startDate": "2025-06-01",
+        "endDate": "2025-06-06",
+        "daily_rate": 100,
+        "baseFee": 300
+    }
+]
